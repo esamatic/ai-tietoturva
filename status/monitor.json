@@ -1,17 +1,17 @@
 {
   "_run": {
-    "changed": 15,
-    "date": "2026-12-09",
+    "changed": 9,
+    "date": "2026-12-10",
     "failed": 1,
     "monitored": 69,
-    "noise": 1
+    "noise": 2
   },
   "a-certs": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-31",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://support.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
     "versions": {
       "61977a606b6e": 1,
@@ -21,16 +21,16 @@
   "a-cmek": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://support.claude.com/en/articles/15505325-what-are-customer-managed-encryption-keys-cmek"
   },
   "a-commercial-terms": {
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-10-21",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://www.anthropic.com/legal/commercial-terms",
     "versions": {
       "0d7ec90aba0a": 1,
@@ -40,23 +40,24 @@
   "a-covered-models": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_change": "2026-11-10",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://privacy.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
     "versions": {
       "0527d60b2f7f": 1,
       "3d65c0297d8c": 1,
       "3fa0402a8fcd": 1,
-      "8aaf2376216b": 1
+      "8aaf2376216b": 1,
+      "a502f6839e78": 1
     }
   },
   "a-cowork-admin": {
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans",
     "versions": {
       "004867ae74ec": 1,
@@ -76,8 +77,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://privacy.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans",
     "versions": {
       "035698df7f2f": 1,
@@ -97,8 +98,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-21",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://www.anthropic.com/legal/data-processing-addendum",
     "versions": {
       "4f33e0c33e9a": 1,
@@ -108,16 +109,21 @@
   "a-enterprise-plan": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
-    "url": "https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan"
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
+    "url": "https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan",
+    "versions": {
+      "71f860abd8ea": 1,
+      "e465080a9704": 1
+    }
   },
   "a-export": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://support.claude.com/en/articles/13346720-export-your-organization-s-data",
     "versions": {
       "05a61d6eb26c": 1,
@@ -136,12 +142,13 @@
   "a-pricing": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://claude.com/pricing",
     "versions": {
       "0bb250db4221": 1,
+      "3f86fb35dd87": 1,
       "5ba9a0f04583": 1,
       "71358e5f042a": 1,
       "83539fff3b27": 1,
@@ -155,9 +162,9 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-04",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_noise": "2026-10-28: vain muotoilua, päivämääriä tai ohitettavia rivejä",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "url": "https://platform.claude.com/docs/en/manage-claude/data-residency",
     "versions": {
       "4a4edc5baea1": 1,
@@ -177,16 +184,16 @@
   "a-retention": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
   },
   "eu-gpai": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://digital-strategy.ec.europa.eu/en/policies/gpai-code-practice",
     "versions": {
       "02c927cc14bb": 1,
@@ -198,8 +205,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://workspace.google.com/intl/en_sg/security/ai-privacy",
     "versions": {
       "8c7db18fdb15": 1,
@@ -210,8 +217,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://cloud.google.com/terms/data-processing-addendum",
     "versions": {
       "3c3f1a2877aa": 1,
@@ -223,8 +230,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/compliance/set-up-advanced-settings-for-data-regions",
     "versions": {
       "6863fa47cf2b": 1,
@@ -236,8 +243,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-11-11",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/compliance/compare-data-region-features-across-google-workspace-editions",
     "versions": {
       "64c5ccd8e2f4": 1,
@@ -250,8 +257,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-11-11",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions",
     "versions": {
       "415f453a0a42": 1,
@@ -263,12 +270,13 @@
   "g-dlp-gemini": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-11-12",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/security/about-dlp-for-gemini",
     "versions": {
       "1fdf4ad82d73": 1,
+      "3cf41621c011": 1,
       "7365c7cb3c6c": 1,
       "cf3e1dfdf695": 1,
       "e6ea9cecc85e": 1
@@ -278,8 +286,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-10-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://business.safety.google/processorterms/",
     "versions": {
       "9dd6013694f3": 1,
@@ -290,8 +298,9 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_noise": "2026-12-10: vain muotoilua, päivämääriä tai ohitettavia rivejä",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-enterprise/manage-your-gemini-enterprise-business-edition-subscription",
     "versions": {
       "2e5528b0aabf": 1,
@@ -302,8 +311,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://cloud.google.com/terms/gemini-enterprise/business",
     "versions": {
       "251a7c0d6bb2": 1,
@@ -316,8 +325,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/compliance-security-controls",
     "versions": {
       "6974518af682": 1,
@@ -327,15 +336,16 @@
   "g-ge-editions-pricing": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://cloud.google.com/gemini-enterprise",
     "versions": {
       "2e7460072773": 1,
       "47d32a3308d7": 1,
       "78bbacc30a4d": 1,
       "9435eff971c7": 1,
+      "a2059f90aae4": 1,
       "fedd0ba8c066": 1
     }
   },
@@ -343,8 +353,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-11-28",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/configure-identity-provider",
     "versions": {
       "35cb7422324a": 1,
@@ -358,8 +368,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-05",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/locations",
     "versions": {
       "7a5a7787027e": 1,
@@ -380,8 +390,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://cloud.google.com/terms/gemini-enterprise/sla",
     "versions": {
       "2b842e869efc": 1,
@@ -395,9 +405,9 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_noise": "2026-11-25: vain rivien järjestys",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-the-gemini-app-on-or-off",
     "versions": {
       "40b95d748723": 1,
@@ -413,8 +423,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://cloud.google.com/terms/generative-ai-indemnified-services",
     "versions": {
       "54c50d888883": 1,
@@ -425,8 +435,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
     "versions": {
       "20223f992fbd": 1,
@@ -438,8 +448,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-25",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://knowledge.workspace.google.com/vault/getting-started/vault-overview",
     "versions": {
       "79995dbe2636": 1,
@@ -450,13 +460,13 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-08",
-    "last_checked": "2026-12-09",
-    "last_noise": "2026-12-09: sivu vuorottelee versioiden välillä (versioon palattu 8 kertaa aiemmin)",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_noise": "2026-12-10: sivu vuorottelee versioiden välillä (versioon palattu 10 kertaa aiemmin)",
+    "last_ok": "2026-12-10",
     "url": "https://workspace.google.com/pricing",
     "versions": {
       "149a16149de4": 9,
-      "295be694fe37": 10,
+      "295be694fe37": 11,
       "4d146c1767e0": 1,
       "8475bcd3220e": 1,
       "8f75d22918a0": 1,
@@ -468,8 +478,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://workspace.google.com/terms/sla/",
     "versions": {
       "108d0027397f": 1,
@@ -483,8 +493,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/overview",
     "versions": {
       "152f72c64e05": 1,
@@ -500,8 +510,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-11-25",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/monitor-comply/audit-logs/overview",
     "versions": {
       "71b93e3f9780": 1,
@@ -517,16 +527,16 @@
   "mi-commercial-terms": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://legal.mistral.ai/terms/commercial-terms-of-service"
   },
   "mi-connectors-admin": {
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-11-25",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/identity-access/connectors",
     "versions": {
       "723231e9a310": 1,
@@ -536,16 +546,16 @@
   "mi-dpa": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://legal.mistral.ai/terms/data-processing-addendum"
   },
   "mi-privacy-controls": {
     "baseline": "2026-10-14",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/security-access/privacy",
     "versions": {
       "2218c229df77": 1,
@@ -557,8 +567,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
     "versions": {
       "e18d0024a957": 1,
@@ -569,8 +579,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-11-25",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso",
     "versions": {
       "0cbc1dabb29e": 1,
@@ -581,9 +591,9 @@
   "mi-sso-quickstart": {
     "baseline": "2026-09-30",
     "error": "404 Client Error: Not Found for url: https://docs.mistral.ai/admin/quickstarts/configure-sso",
-    "failures": 13,
+    "failures": 14,
     "last_change": "2026-11-19",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_ok": "2026-11-23",
     "url": "https://docs.mistral.ai/admin/quickstarts/configure-sso",
     "versions": {
@@ -595,8 +605,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
     "versions": {
       "368a1290a26e": 1,
@@ -608,8 +618,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://docs.mistral.ai/admin/identity-access/user-management",
     "versions": {
       "8559e43a304f": 1,
@@ -622,23 +632,23 @@
   "mi-view-help": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.mistral.ai/en/articles/347632-can-other-people-view-my-conversations"
   },
   "ms-agent-settings": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings"
   },
   "ms-anthropic-subproc": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
     "versions": {
       "17cdc9f56b30": 1,
@@ -655,8 +665,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-11-11",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://support.microsoft.com/en-US/copilot-microsoft365-chat",
     "versions": {
       "739b55150cb6": 1,
@@ -668,9 +678,9 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-08",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_noise": "2026-11-04: vain muotoilua, päivämääriä tai ohitettavia rivejä",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/copilot/privacy-and-protections",
     "versions": {
       "0094850ab0e0": 1,
@@ -689,8 +699,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-10-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview",
     "versions": {
       "92e8f8807ca2": 1,
@@ -700,16 +710,16 @@
   "ms-customer-lockbox": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/purview/customer-lockbox-requests"
   },
   "ms-edp": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection",
     "versions": {
       "1c4b57eaee78": 1,
@@ -723,8 +733,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-10-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/privacy/eudb/eu-data-boundary-learn",
     "versions": {
       "4ac59d4b1d5f": 1,
@@ -735,8 +745,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/multiple-account-access",
     "versions": {
       "32684e946bfb": 1,
@@ -749,8 +759,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-10-24",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/openai-subprocessor",
     "versions": {
       "06f0c2d9efb6": 1,
@@ -763,9 +773,9 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "last_noise": "2026-11-18: vain muotoilua, päivämääriä tai ohitettavia rivejä",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
     "versions": {
       "398ce5edb400": 1,
@@ -780,8 +790,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-12-01",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise",
     "versions": {
       "95c0e59946ae": 1,
@@ -792,8 +802,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-09",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy",
     "versions": {
       "1b9edf29540d": 1,
@@ -807,26 +817,27 @@
   "ms-purview-ai": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview"
   },
   "ms-retention-deletion": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://learn.microsoft.com/en-us/compliance/assurance/assurance-data-retention-deletion-and-destruction-overview"
   },
   "o-apps-admin-help": {
     "baseline": "2026-10-08",
     "failures": 0,
-    "last_change": "2026-12-03",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps",
     "versions": {
       "1ae381ca0e09": 1,
+      "265f7b203264": 1,
       "4f5fed058fe2": 1,
       "558441d258ed": 1,
       "709ae2d4d88f": 1,
@@ -839,9 +850,9 @@
   "o-apps-help": {
     "baseline": "2026-10-01",
     "failures": 0,
-    "last_change": "2026-12-03",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.openai.com/en/articles/11487775-apps-in-chatgpt",
     "versions": {
       "314526f69b61": 1,
@@ -850,15 +861,16 @@
       "649ae681d405": 1,
       "9faf3776e0b1": 1,
       "c13f2d2c16a9": 1,
-      "d2c9d06a58ad": 1
+      "d2c9d06a58ad": 1,
+      "fc4382675b64": 1
     }
   },
   "o-business-data": {
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-11-25",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://openai.com/enterprise-privacy/",
     "versions": {
       "72b7954657d9": 1,
@@ -868,19 +880,20 @@
   "o-dpa": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://openai.com/en-GB/policies/data-processing-addendum/"
   },
   "o-export-help": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-11-28",
-    "last_checked": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
     "last_noise": "2026-11-30: vain muotoilua, päivämääriä tai ohitettavia rivejä",
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "url": "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data",
     "versions": {
+      "08bf6b7cd9e7": 1,
       "33d37847c4d6": 1,
       "3c5108953784": 1,
       "52c347901f31": 1,
@@ -893,8 +906,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-03",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu",
     "versions": {
       "5aef7f66c4b4": 1,
@@ -915,8 +928,8 @@
     "baseline": "2026-09-30",
     "failures": 0,
     "last_change": "2026-12-08",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://openai.com/business/pricing/",
     "versions": {
       "77282d777d6d": 1,
@@ -930,11 +943,12 @@
   "o-residency-help": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-12-07",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_change": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt",
     "versions": {
+      "3c7bbfa17371": 1,
       "646ab8d8c325": 1,
       "83681db4b9b6": 1,
       "c9e542cb7bf1": 1,
@@ -947,8 +961,8 @@
     "baseline": "2026-10-01",
     "failures": 0,
     "last_change": "2026-11-21",
-    "last_checked": "2026-12-09",
-    "last_ok": "2026-12-09",
+    "last_checked": "2026-12-10",
+    "last_ok": "2026-12-10",
     "url": "https://openai.com/policies/service-terms/",
     "versions": {
       "41ed3ccb9a8f": 1,
