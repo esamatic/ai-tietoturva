@@ -1,10 +1,10 @@
 {
   "_run": {
-    "changed": 11,
+    "changed": 4,
     "date": "2026-12-16",
     "failed": 1,
     "monitored": 69,
-    "noise": 0
+    "noise": 1
   },
   "a-certs": {
     "baseline": "2026-09-30",
@@ -475,12 +475,12 @@
     "failures": 0,
     "last_change": "2026-12-16",
     "last_checked": "2026-12-16",
-    "last_noise": "2026-12-14: sivu vuorottelee versioiden välillä (versioon palattu 9 kertaa aiemmin)",
+    "last_noise": "2026-12-16: sivu vuorottelee versioiden välillä (versioon palattu 12 kertaa aiemmin)",
     "last_ok": "2026-12-16",
     "url": "https://workspace.google.com/pricing",
     "versions": {
       "149a16149de4": 10,
-      "295be694fe37": 12,
+      "295be694fe37": 13,
       "354f8737cbbf": 1,
       "4d146c1767e0": 1,
       "8475bcd3220e": 1,
@@ -593,20 +593,21 @@
   "mi-sso": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-11-25",
+    "last_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_ok": "2026-12-16",
     "url": "https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso",
     "versions": {
       "0cbc1dabb29e": 1,
       "689c3d3e07ae": 1,
-      "6b8c5121da84": 1
+      "6b8c5121da84": 1,
+      "cad6f5054e32": 1
     }
   },
   "mi-sso-quickstart": {
     "baseline": "2026-09-30",
     "error": "404 Client Error: Not Found for url: https://docs.mistral.ai/admin/quickstarts/configure-sso",
-    "failures": 19,
+    "failures": 20,
     "last_change": "2026-11-19",
     "last_checked": "2026-12-16",
     "last_ok": "2026-11-23",
@@ -666,7 +667,7 @@
   "ms-anthropic-subproc": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-12-12",
+    "last_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_ok": "2026-12-16",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor",
@@ -675,6 +676,7 @@
       "2620ff1f300c": 1,
       "530988610622": 1,
       "597d7f167b95": 1,
+      "5f15867fb4a1": 1,
       "70cbc08e5719": 1,
       "9d347e66b83f": 1,
       "a2e3eaa866e4": 1,
@@ -698,13 +700,14 @@
   "ms-chat-privacy": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-10-08",
+    "last_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_noise": "2026-11-04: vain muotoilua, päivämääriä tai ohitettavia rivejä",
     "last_ok": "2026-12-16",
     "url": "https://learn.microsoft.com/en-us/copilot/privacy-and-protections",
     "versions": {
       "0094850ab0e0": 1,
+      "656c90c2baf4": 1,
       "9dbf4c647864": 1
     }
   },
@@ -823,13 +826,14 @@
   "ms-privacy": {
     "baseline": "2026-09-30",
     "failures": 0,
-    "last_change": "2026-12-09",
+    "last_change": "2026-12-16",
     "last_checked": "2026-12-16",
     "last_ok": "2026-12-16",
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy",
     "versions": {
       "1b9edf29540d": 1,
       "36b2ac84b2d2": 1,
+      "4a009e709d02": 1,
       "4e587e9745d9": 1,
       "6a2f28b6efd0": 1,
       "9be0d0a4d20a": 1,
